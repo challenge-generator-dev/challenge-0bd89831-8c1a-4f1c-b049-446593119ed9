@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: inventario
+  main:
+    # Desactiva el servidor embebido: la aplicación se ejecuta como proceso de consola.
+    web-application-type: none
+
+inventario:
+  consola:
+    # Habilita el flujo interactivo de registro, consulta y eliminación de productos.
+    habilitada: true
